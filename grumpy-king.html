@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Grumpy Peater | GrumpyMesh</title>
+<title>Grumpy King | GrumpyMesh</title>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: Arial, Helvetica, sans-serif; background: #0b0b0b; color: #fff; min-height: 100vh; display: flex; flex-direction: column; overflow-x: hidden; position: relative; }
@@ -112,6 +112,61 @@ body::before { content: ""; position: absolute; inset: 0; background: radial-gra
   .gallery-item:first-child { grid-column: auto; }
   .gallery-item img,
   .gallery-item:first-child img { height: auto; max-height: none; }
+}
+
+.wild-banner {
+  width: 100%;
+  max-width: 820px;
+  margin: 28px auto 10px;
+  padding: 22px 24px;
+  border: 2px solid #ff7a00;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(255,122,0,.16), rgba(18,18,18,.98));
+  box-shadow: 0 0 24px rgba(255,122,0,.14);
+  color: #f1f1f1;
+  font-size: 19px;
+  line-height: 1.65;
+  text-align: center;
+}
+.wild-banner strong { color: #ff7a00; }
+.wild-banner a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid #ff7a00;
+  background: #ff7a00;
+  color: #111;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+.wild-banner a:hover { background: #ff9500; transform: translateY(-2px); }
+@media (max-width: 600px) {
+  .wild-banner { padding: 18px 14px; font-size: 17px; }
+}
+
+
+.docs-button-wrap {
+  margin: 28px auto 10px;
+  text-align: center;
+}
+.docs-button {
+  display: inline-block;
+  text-decoration: none;
+  padding: 16px 38px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  transition: .25s;
+  border: 2px solid #ff7a00;
+  color: #ff7a00;
+  background: transparent;
+}
+.docs-button:hover {
+  background: #ff7a00;
+  color: #111;
+  transform: translateY(-2px);
 }
 </style>
 <style>
@@ -296,13 +351,15 @@ nav.top-nav .nav-links a.store-link:hover {
   <div class="nav-links">
     <a href="index.html">Home</a>
     <a href="board.html">Board</a>
-    <a href="grumpy-peater.html" class="active" aria-current="page">Grumpy Peater</a>
+    <a href="grumpy-peater.html" class="active" aria-current="page">Grumpy King</a>
     <a href="grumpy-x-repeater.html">Grumpy X</a>
     <a href="grumpy-jr.html">Grumpy Jr</a>
     <a href="avery-natal.html">Avery Repeater</a>
     <a href="accessories.html">Accessories</a>
     <a href="outdoors.html">Outdoors</a>
+    <a href="/grumpys-in-the-wild/">Photos</a>
     <a href="flasher.html">Flash Firmware</a>
+    <a href="https://docs.grumpymesh.com/products_docs/" target="_blank" rel="noopener noreferrer">Docs</a>
     <a href="https://shop.grumpymesh.com" class="store-link" target="_blank" rel="noopener noreferrer">🛒 STORE</a>
     <a href="how-we-got-here.html">How We Got Here</a>
   </div>
@@ -313,7 +370,7 @@ nav.top-nav .nav-links a.store-link:hover {
 <div class="coming">FIRST PREORDERS SOLD OUT IN 8 HOURS - MORE COMING SOON</div>
   <div class="line"></div>
 
-  <div class="headline"> <span class="highlight">The Grumpy King Peater</span></div>
+  <div class="headline"> <span class="highlight">The Grumpy King</span></div>
 
   <div class="description">
     <ul class="features">
@@ -331,37 +388,48 @@ nav.top-nav .nav-links a.store-link:hover {
   </div>
 
   <div class="sneak" hidden>
-    <img src="Media/grumpy-peater-sneak.jpg" alt="Grumpy Peater preview" onload="this.parentElement.hidden=false" onerror="this.parentElement.hidden=true">
+    <img src="Media/grumpy-peater-sneak.jpg" alt="Grumpy King preview" onload="this.parentElement.hidden=false" onerror="this.parentElement.hidden=true">
   </div>
 
 
-  <section class="gallery" aria-label="Grumpy Peater photos">
-    <div class="gallery-title">THE GRUMPY PEATER IN THE FIELD</div>
+
+  <div class="docs-button-wrap">
+    <a class="docs-button" href="https://docs.grumpymesh.com/products_docs/" target="_blank" rel="noopener noreferrer">View Docs</a>
+  </div>
+
+  <section class="wild-banner" aria-label="More Grumpy King deployments">
+    <p><strong>Want to see more pictures of Grumpy King Repeaters deployed?</strong></p>
+    <p>Check out our <strong>“In the Wild”</strong> page to see them out in the field.</p>
+    <a href="/grumpys-in-the-wild/" aria-label="View GrumpyMesh In the Wild photos">📸 View Photos — In the Wild</a>
+  </section>
+
+  <section class="gallery" aria-label="Grumpy King photos">
+    <div class="gallery-title">THE GRUMPY KING IN THE FIELD</div>
     <div class="gallery-grid">
       <figure class="gallery-item">
         <a href="Media/grumpy-peater-installed-driveway.jpg" target="_blank" rel="noopener noreferrer">
-          <img src="Media/grumpy-peater-installed-driveway.jpg" alt="Grumpy Peater mounted on a wooden post outdoors">
+          <img src="Media/grumpy-peater-installed-driveway.jpg" alt="Grumpy King mounted on a wooden post outdoors">
         </a>
-        <figcaption>Grumpy Peater mounted and running outdoors.</figcaption>
+        <figcaption>Grumpy King mounted and running outdoors.</figcaption>
       </figure>
 
       <figure class="gallery-item">
         <a href="Media/grumpy-peater-back.jpg" target="_blank" rel="noopener noreferrer">
-          <img src="Media/grumpy-peater-back.jpg" alt="Rear view of the Grumpy Peater enclosure">
+          <img src="Media/grumpy-peater-back.jpg" alt="Rear view of the Grumpy King enclosure">
         </a>
         <figcaption>Rear view showing the mounting structure.</figcaption>
       </figure>
 
       <figure class="gallery-item">
         <a href="Media/grumpy-peater-side.jpg" target="_blank" rel="noopener noreferrer">
-          <img src="Media/grumpy-peater-side.jpg" alt="Side view of the Grumpy Peater enclosure">
+          <img src="Media/grumpy-peater-side.jpg" alt="Side view of the Grumpy King enclosure">
         </a>
-        <figcaption>Side profile of the Grumpy Peater.</figcaption>
+        <figcaption>Side profile of the Grumpy King.</figcaption>
       </figure>
 
       <figure class="gallery-item">
         <a href="Media/grumpy-peater-mounted-pole.jpg" target="_blank" rel="noopener noreferrer">
-          <img src="Media/grumpy-peater-mounted-pole.jpg" alt="Grumpy Peater mounted to a metal pole">
+          <img src="Media/grumpy-peater-mounted-pole.jpg" alt="Grumpy King mounted to a metal pole">
         </a>
         <figcaption>Mounted to a pole with the solar panel positioned beside the repeater.</figcaption>
       </figure>
@@ -377,7 +445,7 @@ nav.top-nav .nav-links a.store-link:hover {
 
   <div class="logo-card">
     <img src="Media/Logo.jpg" alt="GrumpyMesh logo">
-    <p><strong>Sign up for email updates to learn when the Grumpy King Peaters are back in stock!</strong></p>
+    <p><strong>Sign up for email updates to learn when the Grumpy King Repeaters are back in stock!</strong></p>
   </div>
 
   <p class="tagline">Because No One Else Could Get It Right.</p>
