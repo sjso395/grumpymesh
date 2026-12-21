@@ -330,6 +330,19 @@ img, video, iframe { max-width:100%; height:auto; }
     }
 }
 
+
+/* 2026 community milestone banner */
+.sales-milestone{width:min(900px,92%);margin:42px auto 10px;padding:30px 28px;border:2px solid #ff7a00;border-radius:16px;background:linear-gradient(145deg,rgba(255,122,0,.14),rgba(18,18,18,.96));box-shadow:0 0 28px rgba(255,122,0,.16);text-align:center}
+.sales-milestone h2{color:#ff7a00;font-size:clamp(25px,4vw,34px);margin:0 0 8px;line-height:1.2}
+.sales-milestone .milestone-intro{color:#eee;font-size:19px;margin:0 0 20px}
+.sales-milestone .sales-counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 auto 22px}
+.sales-milestone .sales-count{padding:15px 8px;border:1px solid #49301e;border-radius:10px;background:rgba(0,0,0,.42)}
+.sales-milestone .sales-count strong{display:block;color:#ff7a00;font-size:34px;line-height:1.15}
+.sales-milestone .sales-count span{display:block;color:#eee;font-size:15px;font-weight:700;margin-top:5px}
+.sales-milestone .milestone-total{font-size:clamp(21px,3vw,28px);font-weight:900;line-height:1.35;color:#fff;margin:0 0 14px}
+.sales-milestone .milestone-total em{color:#ff7a00;font-style:normal}
+.sales-milestone .milestone-thanks{color:#d5d5d5;font-size:17px;line-height:1.65;margin:0}
+@media(max-width:620px){.sales-milestone{padding:24px 16px}.sales-milestone .sales-counts{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.sales-milestone .sales-count strong{font-size:30px}.sales-milestone .sales-count span{font-size:14px}.sales-milestone .milestone-intro{font-size:17px}}
 </style>
 <!-- MailerLite Universal -->
 <script>
@@ -647,6 +660,19 @@ nav.top-nav .nav-links a.store-link:hover {
 <div class="container">
 <div class="line"></div>
 
+<section class="sales-milestone" aria-label="2026 GrumpyMesh sales milestone">
+  <h2>Thank You, GrumpyMesh Community!</h2>
+  <p class="milestone-intro">So far in 2026 we have sold:</p>
+  <div class="sales-counts">
+    <div class="sales-count"><strong>60</strong><span>King Repeaters</span></div>
+    <div class="sales-count"><strong>63</strong><span>Grumpy Boards</span></div>
+    <div class="sales-count"><strong>46</strong><span>Jr Repeaters</span></div>
+    <div class="sales-count"><strong>15</strong><span>X Repeaters</span></div>
+  </div>
+  <p class="milestone-total">That’s <em>184 Grumpy Devices</em> that have been ordered around the United States in under 4 months!</p>
+  <p class="milestone-thanks">Thank you to everyone who supported this so far, and we can’t wait to see what 2027 brings!</p>
+</section>
+
 <div class="headline">
 The First-Ever Repeater Specifically Designed for
 <span class="highlight">MeshCore</span>
@@ -676,7 +702,8 @@ To see how we got here and why we started the Grumpy Mesh business, click on the
        rel="noopener noreferrer">
         VIEW DOCS
     </a>
-</div><div class="announcement">
+</div>
+<div class="announcement">
     <h2>📸 Grumpy's in the Wild</h2>
     <p>
         See Grumpy Mesh gear out in the real world! Check out deployments from towers,
