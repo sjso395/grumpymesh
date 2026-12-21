@@ -168,6 +168,41 @@ body::before { content: ""; position: absolute; inset: 0; background: radial-gra
   color: #111;
   transform: translateY(-2px);
 }
+
+/* GrumpyMesh email signup — matching the Board and homepage */
+.king-signup {
+  width: 100%;
+  max-width: 760px;
+  margin: 55px auto 10px;
+  padding: 36px 30px;
+  text-align: center;
+  border: 2px solid #ff7a00;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(255,122,0,.12), rgba(18,18,18,.98));
+  box-shadow: 0 0 24px rgba(255,122,0,.14);
+}
+.king-signup h2 {
+  color: #ff7a00;
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+.king-signup p {
+  color: #d0d0d0;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0 auto 10px;
+}
+.king-signup .ml-embedded {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+}
+@media (max-width: 600px) {
+  .king-signup { padding: 26px 16px; }
+  .king-signup h2 { font-size: 24px; }
+  .king-signup p { font-size: 16px; }
+}
+
 </style>
 <style>
 /* ===== GrumpyMesh Standard Top Banner & Navigation ===== */
@@ -339,6 +374,15 @@ nav.top-nav .nav-links a.store-link:hover {
 /* ===== End GrumpyMesh Standard Top Banner & Navigation ===== */
 </style>
 
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2524676');
+</script>
+<!-- End MailerLite Universal -->
 </head>
 <body>
 
@@ -446,6 +490,12 @@ nav.top-nav .nav-links a.store-link:hover {
     <img src="Media/Logo.jpg" alt="GrumpyMesh logo">
     <p><strong>Sign up for email updates to learn when the Grumpy King Repeaters are back in stock!</strong></p>
   </div>
+
+  <section class="king-signup" aria-label="Email updates">
+    <h2>Get Notified When Grumpy King Repeaters Are Available</h2>
+    <p>Sign up for GrumpyMesh email updates to hear about the next release and other news from GrumpyMesh.</p>
+    <div class="ml-embedded" data-form="Pc8Yta"></div>
+  </section>
 
   <p class="tagline">Because No One Else Could Get It Right.</p>
   <a class="back" href="index.html">← Back to GrumpyMesh</a>
