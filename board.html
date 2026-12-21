@@ -472,6 +472,43 @@ footer a:hover{
     .board-gallery-item.full{grid-column:auto;}
 }
 
+
+/* GrumpyMesh release announcement banner — matching the Grumpy King page */
+.release-banner{
+    display:block;
+    width:min(820px, calc(100% - 40px));
+    margin:0 auto 30px;
+    padding:22px 24px;
+    border:2px solid #ff7a00;
+    border-radius:14px;
+    background:linear-gradient(135deg, rgba(255,122,0,.16), rgba(18,18,18,.98));
+    box-shadow:0 0 24px rgba(255,122,0,.14);
+    color:#f1f1f1;
+    font-size:18px;
+    line-height:1.6;
+    text-align:center;
+
+    text-align:center !important;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+.release-banner-title{
+    color:#ff7a00 !important;
+    font-size:clamp(20px, 3vw, 27px) !important;
+    font-weight:900 !important;
+    margin:0 0 7px !important;
+}
+.release-banner p{
+    width:100%;
+    max-width:100%;
+    margin-left:auto !important;
+    margin-right:auto !important;
+    text-align:center !important;
+}
+.release-banner p:last-child{margin:0 auto !important;}
+
 </style>
 
 <style>
@@ -769,19 +806,22 @@ nav.top-nav .nav-links a.store-link:hover {
     <a href="index.html">Home</a>
     <a href="board.html" class="active" aria-current="page">Board</a>
     <a href="grumpy-king.html">Grumpy King</a>
-    <a href="grumpy-x-repeater.html">Grumpy X</a>
     <a href="grumpy-jr.html">Grumpy Jr</a>
     <a href="avery-natal.html">Avery Repeater</a>
     <a href="accessories.html">Accessories</a>
     <a href="outdoors.html">Outdoors</a>
     <a href="flasher.html">Flash Firmware</a>
+    <a href="https://docs.grumpymesh.com/products_docs/" target="_blank" rel="noopener noreferrer">Docs</a>
     <a href="https://shop.grumpymesh.com" class="store-link" target="_blank" rel="noopener noreferrer">🛒 STORE</a>
     <a href="how-we-got-here.html">How We Got Here</a>
   </div>
 </nav>
 
 <div class="hero">
-    <div class="tag" style="background:rgba(255,0,0,.15);color:#ff4444;border-color:rgba(255,68,68,.4);">SOLD OUT IN UNDER 7 HOURS!</div>
+    <section class="release-banner" aria-label="Grumpy Board release announcement">
+        <p class="release-banner-title">4th Release of Grumpy Boards Sold Out in 20 Mins!!</p>
+        <p>Make sure to sign up for email updates below to find out when the next release is available.</p>
+    </section>
     <h1><span>Grumpy</span> Board</h1>
     <p>A standalone 1 watt MeshCore board with SMA antenna connector and external Wi-Fi antenna. Build your own repeater, portable node, or custom project.</p>
 
